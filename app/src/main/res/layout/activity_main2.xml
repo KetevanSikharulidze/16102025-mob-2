@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity2"
+    android:background="#f6f6f6">
+
+    <TextView
+        android:id="@+id/screen2TitleTV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Confirm"
+        android:textSize="19sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/screen2ReviewYourInputSubTitleTV"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="40dp"
+        android:text="Review Your Input"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/screen2TitleTV" />
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:layout_marginEnd="20dp"
+        android:text="Please confirm the information you entered is correct."
+        android:textColor="#707070"
+        android:textSize="17sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/screen2ReviewYourInputSubTitleTV"
+        app:layout_constraintTop_toBottomOf="@+id/screen2ReviewYourInputSubTitleTV" />
+
+    <LinearLayout
+        android:id="@+id/screen2LinearLayout2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/frame_bg"
+        android:backgroundTint="@color/white"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:layout_marginTop="10dp"
+        app:layout_constraintEnd_toEndOf="@+id/screen2LinearLayout1"
+        app:layout_constraintStart_toStartOf="@+id/screen2LinearLayout1"
+        app:layout_constraintTop_toBottomOf="@+id/screen2LinearLayout1">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Number Input"
+            android:textColor="#888888"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/screen2InputNumberET"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter your number"
+            android:background="@null"
+            android:textColor="@color/black"
+            android:inputType="number"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/screen2LinearLayout1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/frame_bg"
+        android:backgroundTint="@color/white"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintEnd_toEndOf="@+id/textView3"
+        app:layout_constraintStart_toStartOf="@+id/textView3"
+        app:layout_constraintTop_toBottomOf="@+id/textView3">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Text Input"
+            android:textColor="#888888"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/screen2InputTextTV"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="This is the text you entered"
+            android:textColor="@color/black" />
+
+    </LinearLayout>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/appCompatButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/frame_bg"
+        android:backgroundTint="#E6F4FF"
+        android:text="Edit"
+        android:textAllCaps="false"
+        android:textColor="#2196F3"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@id/screen2LinearLayout2"
+        app:layout_constraintStart_toStartOf="@id/screen2LinearLayout2"
+        app:layout_constraintTop_toBottomOf="@+id/screen2LinearLayout2" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/screen2ConfirmBtn"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/frame_bg"
+        android:backgroundTint="#2196F3"
+        android:text="Confirm"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:layout_marginTop="10dp"
+        app:layout_constraintEnd_toEndOf="@+id/appCompatButton"
+        app:layout_constraintStart_toStartOf="@+id/appCompatButton"
+        app:layout_constraintTop_toBottomOf="@+id/appCompatButton" />
+
+    <ImageButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@null"
+        android:src="@drawable/ic_back_arrow"
+        app:layout_constraintStart_toStartOf="@+id/screen2ReviewYourInputSubTitleTV"
+        app:layout_constraintTop_toTopOf="@+id/screen2TitleTV" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
